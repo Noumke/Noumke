@@ -2,7 +2,7 @@
 
 ### BUT Data Science | Futur Data Engineer | IUT Aurillac
 
-Actuellement en deuxième année de BUT Science des données, parcours Visualisation et conception d'outils décisionnels, je développe des compétences en Python, SQL, R et Java. Je travaille également avec des outils de développement comme JavaScript, Django et les API.
+Actuellement en troisième année de BUT Science des données, parcours Visualisation et conception d'outils décisionnels, je développe des compétences en Python, SQL, R et Java. Je travaille également avec des outils de développement comme JavaScript, Django et les API.
 
 J'estime être en mesure de vous aider dans toutes vos tâches liées à la data.
 
